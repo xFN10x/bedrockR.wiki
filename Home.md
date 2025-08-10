@@ -22,7 +22,7 @@ From here, enter infomation about your mod.
 
 **Minimum Engine Version** - This specifys the lowest supported version of the game that it supports. Unless you have a reason, you should probably set it to the current version of the gamme.
 
-After adding those, change the icon, then create the mod. (WARNING!!!!!: YOU MUST SELECT AN ICON, OR IT WILL ERROR WITH "Please select a file.")
+After adding those, change the icon, then create the mod. **(WARNING!!!!!: YOU MUST SELECT AN ICON, OR IT WILL ERROR WITH "Please select a file.")**
 
 ### Optional Step 1.5: Enable MC Sync for Debugging
 When you create your addon, it will ask to enabled Minecraft Sync. Minecraft sync will automaticly copy your addon files to Minecraft, so you can easily update your mod, and test it just by reloading your world. **It will also ask to enable it everytime you open your addon.**
