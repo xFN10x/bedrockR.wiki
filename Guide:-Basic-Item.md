@@ -25,25 +25,24 @@ From here, enter infomation about your mod.
 After adding those, change the icon, then create the mod. **(WARNING!!!!!: YOU MUST SELECT AN ICON, OR IT WILL ERROR WITH "Please select a file.")**
 
 ### Optional Step 1.5: Enable MC Sync for Debugging
-When you create your addon, it will ask to enabled Minecraft Sync. Minecraft sync will automaticly copy your addon files to Minecraft, so you can easily update your mod, and test it just by reloading your world. **It will also ask to enable it everytime you open your addon.**
+When you create your addon, it will ask to enable Minecraft Sync. Minecraft sync will automatically copy your addon files to Minecraft, so you can easily update your mod and test it just by reloading your world. **It will also ask to enable it every time you open your addon.**
 
 ### Step 2: Create the item
-Now click the big "+" button on the right, select "Item" and click create.
-Now you will be met with a standerd element creation screen.
-![image needed](url)
-Fill out the fields, and add components, click the "?" button to get help about specific things.
+Now, click the big "+" button on the right, select "Item," and click "Create."
+Now you will be met with a standard element creation screen."
+Fill out the fields and add components. Click the "?" button for help with specific tasks.
 
 <img width="984" height="554" alt="Screenshot 2025-08-07 212350" src="https://github.com/user-attachments/assets/96bc2d19-5f02-4b4c-b071-483969d201ae" />
 
 ### Step 3: Build your addon
-Now that you have your item, its time to test it. Click the Green Hammer left to the play button to build your addon. (The smaller hammer is to re-build your addon, only used if you have issues with building)
+Now that you have your item, it's time to test it. Click the Green Hammer left of the play button to build your addon. (The smaller hammer is to re-build your addon, only used if you have building issues.)
 
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/24102e8e-2a95-486d-aeca-40bf5c522c48" />
 
 Now that you have built your addon, and also synced it, 
 
 ### Step 4: Test in Minecraft
-Now, its time to create a testing world. Go create a world, and add the resource, and behaviour packs. Set the gamemode to creative, and enable cheats. **You do not need experiments, unless bedrockR tells you.**
+Now, its time to create a testing world. Go create a world, add the resource, and behaviour packs. Set the gamemode to creative, and enable cheats. **You do not need experiments, unless bedrockR tells you.**
 
 <img width="555" height="454" alt="image" src="https://github.com/user-attachments/assets/c334eb7d-5c04-491d-840c-ea940901fcb1" />
 <img width="555" height="454" alt="image" src="https://github.com/user-attachments/assets/3e290a82-2f76-444d-9aa5-0a98f4505420" />
