@@ -6,3 +6,5 @@ Here you will be able to find helpful guides, and other info about bedrockR.
 **[How to make a basic item](https://github.com/xFN10x/bedrockR/wiki/Guide:-Basic-Item)**
 
 **[How to make a basic block](https://github.com/xFN10x/bedrockR/wiki/Guide:-Basic-Block)**
+
+Tutorial for scripting coming soon!
