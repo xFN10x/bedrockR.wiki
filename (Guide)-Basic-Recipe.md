@@ -91,3 +91,6 @@ not only will that work by itself, but the following will also work:
 ### 2x2 recipes
 
 To make a 2x2 recipe that you can make in your inventory, just make the recipe not use more than the 2x2 space in the pattern value.
+
+This recipe can be used in the player's inventory
+![this works](2x2.png)
