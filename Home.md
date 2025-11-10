@@ -1,6 +1,6 @@
 # Welcome to the bedrockR wiki
 
-Here you will be able to find helpful guides, and other info about bedrockR. 
+Here you will be able to find helpful guides, and other info about bedrockR.
 
 ***Currently on version a1.3, these guides will help you.***
 
