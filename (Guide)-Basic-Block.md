@@ -2,8 +2,7 @@
 
 _Please refer to the [Item Guide](https://github.com/xFN10x/bedrockR/wiki/Guide:-Basic-Item) on how to make a workspace._
 
-Video Guide:
-<video src="/showcase.mp4">
+[Video Guide](https://youtu.be/9jPjytUK-U0)
 
 ## Step 1: Add the Block Texture
 

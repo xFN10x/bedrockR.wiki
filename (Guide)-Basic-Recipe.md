@@ -1,7 +1,6 @@
 # How to make Simple Recipe
 
-Video Guide:
-<video src="/showcase.mp4">
+[Video Guide](https://youtu.be/9jPjytUK-U0)
 
 ## Step 1: Create the Addon
 
