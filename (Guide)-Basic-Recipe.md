@@ -1,5 +1,8 @@
 # How to make Simple Recipe
 
+Video Guide:
+<video src="/showcase.mp4">
+
 ## Step 1: Create the Addon
 
 *Skip to step 2 if you already have an addon*
@@ -36,7 +39,7 @@ Now that you have your addon setup, press the green "+" button on the left, sele
 
 You should get this screen.
 
-![recipe screen](recipeingame.png)
+![recipe screen](recipe.png)
 
 From here, you can fill out the fields,
 
