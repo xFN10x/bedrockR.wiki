@@ -1,5 +1,7 @@
 # How to make Simple Item
 
+[Video Guide](https://youtu.be/RnXXnm1zgss)
+
 ## Step 1: Create the Addon
 
 *Skip to step 2 if you already have an addon*
